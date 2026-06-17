@@ -5,7 +5,7 @@ function StatItem({ end, suffix, label }) {
   const { count, ref } = useCountUp(end, 2000);
   return (
     <div ref={ref} className="flex flex-col max-md:items-center reveal-scale transition-transform duration-500 hover:scale-110 cursor-default">
-      <div className="font-heading text-[5rem] lg:text-[7rem] font-black leading-none text-brand-primary tracking-tighter drop-shadow-[0_0_20px_rgba(249,112,9,0.2)] group-hover:animate-pulse">
+      <div className="font-heading text-[clamp(3rem,7vw,7rem)] font-black leading-none text-brand-primary tracking-tighter drop-shadow-[0_0_20px_rgba(249,112,9,0.2)] group-hover:animate-pulse">
         {count}<span className="text-brand-accent">{suffix}</span>
       </div>
       <div className="text-[1.1rem] font-bold text-slate-300 tracking-wider uppercase mt-2">{label}</div>

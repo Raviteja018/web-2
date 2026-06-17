@@ -16,7 +16,7 @@ export default function Hero() {
             WorldTek Innovations Pvt. Ltd.
           </div>
 
-          <h1 className="text-[3.2rem] sm:text-[4rem] lg:text-[4.5rem] font-black leading-[1.05] text-white mb-6 tracking-tight uppercase">
+          <h1 className="text-[clamp(2.4rem,5vw,4.5rem)] font-black leading-[1.05] text-white mb-6 tracking-tight uppercase">
             Empowering <br className="hidden lg:block" /> businesses with <br className="hidden lg:block" /> <span className="text-brand-primary relative">WORLDTEK.
               <svg className="absolute w-full h-3 -bottom-1 left-0 text-brand-accent/50" viewBox="0 0 100 20" preserveAspectRatio="none">
                 <path d="M0,10 Q50,20 100,0" stroke="currentColor" strokeWidth="8" fill="none" />
@@ -46,10 +46,10 @@ export default function Hero() {
         </div>
 
         {/* Right Content - Dynamic Tech Graphic */}
-        <div className="relative w-full h-[600px] max-lg:hidden animate-fade-in-left">
+        <div className="relative w-full h-[min(600px,55vh)] max-lg:hidden animate-fade-in-left">
 
           {/* Glowing Orb Background */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-brand-primary/20 rounded-full blur-[100px] animate-pulse-soft" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[clamp(260px,26vw,400px)] h-[clamp(260px,26vw,400px)] bg-brand-primary/20 rounded-full blur-[100px] animate-pulse-soft" />
 
           {/* Central Globe/Core Element */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-slate-900/80 border border-slate-700/50 rounded-full shadow-[0_0_50px_rgba(0,0,0,0.5)] flex items-center justify-center z-10 backdrop-blur-xl transition-transform duration-700 hover:scale-110">
@@ -60,11 +60,11 @@ export default function Hero() {
           </div>
 
           {/* Orbiting Rings */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] border border-slate-800 rounded-full animate-[spin_20s_linear_infinite]">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[clamp(220px,22vw,350px)] h-[clamp(220px,22vw,350px)] border border-slate-800 rounded-full animate-[spin_20s_linear_infinite]">
             {/* Orbit Node */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-blue-500 rounded-full shadow-[0_0_15px_rgba(59,130,246,0.8)]" />
           </div>
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] border border-slate-800/60 rounded-full animate-[spin_30s_linear_infinite_reverse]">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[clamp(300px,30vw,500px)] h-[clamp(300px,30vw,500px)] border border-slate-800/60 rounded-full animate-[spin_30s_linear_infinite_reverse]">
             {/* Orbit Node */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-3 h-3 bg-brand-primary rounded-full shadow-[0_0_15px_rgba(249,112,9,0.8)]" />
           </div>

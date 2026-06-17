@@ -99,16 +99,26 @@
 /* --- Global Reset --- */
 @layer base {
   html {
+    box-sizing: border-box;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    min-height: 100%;
+    width: 100%;
+  }
+
+  *, *::before, *::after {
+    box-sizing: inherit;
   }
 
   body {
+    margin: 0;
+    padding-inline: 1rem;
     font-family: var(--font-body);
     background-color: #0B1120;
     color: #f8fafc;
     overflow-x: hidden;
+    min-height: 100%;
     selection-background-color: theme(--color-brand-primary);
     selection-color: white;
   }
